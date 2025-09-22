@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hestia v2: From Speculation to Stewardship</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 320px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .flow-arrow {
+            font-size: 2rem;
+            line-height: 1;
+            color: #7A5195;
+            transform: translateY(1.5rem);
+        }
+        .hearth {
+            font-size: 6rem;
+            text-shadow: 0 0 25px #FFA600;
+        }
+    </style>
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <div class="container mx-auto p-4 md:p-8">
+        
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-[#003F5C] mb-2">Hestia v2 Framework</h1>
+            <p class="text-xl md:text-2xl text-[#374C80]">Building a Life-Affirming Hearth for Commons Protectors</p>
+        </header>
+
+        <main class="space-y-12">
+
+            <section id="conundrum" class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-[#003F5C] text-center mb-6">The Conundrum: A Clash of Logics</h2>
+                <p class="max-w-3xl mx-auto text-center text-lg mb-8">Traditional Token-Curated Registries (TCRs) and bonding curves import speculative logic into domains that require long-term stewardship. This creates fundamental tensions that undermine the goal of protecting persistent commons like open standards, ecosystems, and cultural knowledge.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8 text-center">
+                    <div class="border-4 border-[#EF5675] rounded-lg p-6">
+                        <h3 class="text-2xl font-semibold text-[#BC5090] mb-3">Speculative Logic</h3>
+                        <p class="text-6xl font-bold text-[#EF5675] mb-4">📈</p>
+                        <p class="text-lg font-semibold">"Buy Low, Sell High"</p>
+                        <p class="mt-2">Value is tied to scarcity and crisis. Profit is realized by exiting the system, creating a vacuum.</p>
+                    </div>
+                    <div class="border-4 border-[#7A5195] rounded-lg p-6">
+                        <h3 class="text-2xl font-semibold text-[#374C80] mb-3">Stewardship Logic</h3>
+                        <p class="text-6xl font-bold text-[#7A5195] mb-4">🔄</p>
+                        <p class="text-lg font-semibold">"Stay, Deepen, Metabolize"</p>
+                        <p class="mt-2">Value is created through persistence and flourishing. Success means staying engaged to nurture the commons.</p>
+                    </div>
+                </div>
+            </section>
+            
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                <section id="paradox" class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                    <h2 class="text-3xl font-bold text-[#003F5C] mb-2">1. The Paradox of Success</h2>
+                    <p class="text-lg mb-6">If protection is effective, the commons flourishes, stress declines, and participation demand drops. The bonding curve flattens, penalizing the very protectors who created success. The mechanism unintentionally inverts ecological logic: it pays out in crisis, but not in flourishing.</p>
+                    <div class="chart-container">
+                        <canvas id="paradoxChart"></canvas>
+                    </div>
+                    <p class="text-center mt-4 font-semibold text-[#374C80]">In the old model, token value is inversely correlated with the health of the commons.</p>
+                </section>
+
+                <section id="exit-dilemma" class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                    <h2 class="text-3xl font-bold text-[#003F5C] mb-2">2. The Exit-to-Profit Dilemma</h2>
+                    <p class="text-lg mb-6">To realize profits, a steward must deregister their tokens, losing their status, voice, and protective capacity. This incentivizes a harmful cycle of short-term protection followed by exit, leaving the commons vulnerable.</p>
+                    <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4 text-center">
+                        <div class="p-4 bg-gray-50 rounded-lg shadow-inner w-48">
+                            <h4 class="font-bold text-[#003F5C]">Protect Commons</h4>
+                        </div>
+                        <div class="flow-arrow hidden md:block">→</div>
+                        <div class="flow-arrow block md:hidden">↓</div>
+                        <div class="p-4 bg-gray-50 rounded-lg shadow-inner w-48">
+                            <h4 class="font-bold text-[#BC5090]">Deregister to Profit</h4>
+                        </div>
+                        <div class="flow-arrow hidden md:block">→</div>
+                         <div class="flow-arrow block md:hidden">↓</div>
+                        <div class="p-4 bg-red-100 border border-red-400 rounded-lg shadow-inner w-48">
+                            <h4 class="font-bold text-red-700">Stewardship Vacuum</h4>
+                        </div>
+                    </div>
+                     <p class="text-center mt-8 font-semibold text-[#374C80]">The profit motive actively removes protectors from the system.</p>
+                </section>
+            </div>
+            
+            <section id="iterations" class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-8">Hestia v2: Forging Solutions for Persistence</h2>
+                <p class="max-w-3xl mx-auto text-center text-lg mb-10">To resolve these tensions, Hestia v2 introduces new mechanisms that reward flourishing and persistence. We blend the crisis-response utility of curves with systems that provide sustenance for long-term stewardship.</p>
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    
+                    <div class="col-span-1 md:col-span-2 text-center">
+                        <h3 class="text-2xl font-semibold text-[#003F5C] mb-4">Solution A: Rewarding Flourishing</h3>
+                        <p class="text-lg mb-6">We decouple value from pure scarcity by introducing metrics of commons health. This aligns financial reward with ecological success.</p>
+                    </div>
+
+                    <div class="p-4 border rounded-lg">
+                        <h4 class="font-bold text-xl text-[#374C80] mb-3">Dual Curve System</h4>
+                        <p class="mb-4">Value is created from two sources: Curve A rises with stress, rewarding urgent defense. Curve B rises with sustained stewardship, rewarding long-term health and abundance.</p>
+                         <div class="chart-container h-64 sm:h-72">
+                            <canvas id="dualCurveChart"></canvas>
+                        </div>
+                    </div>
+                    
+                    <div class="p-4 border rounded-lg">
+                        <h4 class="font-bold text-xl text-[#374C80] mb-3">Health Index Multiplier</h4>
+                        <p class="mb-4">The token's value is also multiplied by a "Commons Health Index," based on metrics like biodiversity, resilience, or adoption of open standards.</p>
+                        <div class="bg-[#FFA600] text-white p-6 rounded-lg text-center shadow-lg">
+                            <p class="text-lg font-bold">Token Value = </p>
+                            <p class="text-2xl font-bold">(Registry Size) x (Health Index)</p>
+                            <p class="mt-2">Early protectors profit when the commons is healthier, not just when it's under attack.</p>
+                        </div>
+                    </div>
+
+                    <div class="col-span-1 md:col-span-2 text-center mt-8">
+                        <h3 class="text-2xl font-semibold text-[#003F5C] mb-4">Solution B: Rewarding Persistence</h3>
+                        <p class="text-lg mb-6">We redesign the profit mechanism so stewards are rewarded for staying in the registry, not for exiting.</p>
+                    </div>
+
+                    <div class="p-4 border rounded-lg">
+                        <h4 class="font-bold text-xl text-[#374C80] mb-3">Yield Without Exit</h4>
+                        <p>Instead of a one-time exit payment, stewards receive a continuous yield while their tokens remain staked. This sustenance can be linked to treasury streams or sponsorships.</p>
+                        <div class="chart-container h-64 sm:h-72">
+                           <canvas id="yieldChart"></canvas>
+                        </div>
+                    </div>
+                    
+                    <div class="p-4 border rounded-lg flex flex-col justify-center">
+                        <h4 class="font-bold text-xl text-[#374C80] mb-3">Reputation & Streaming</h4>
+                        <p class="mb-4">Tokens can be converted into a non-tradable reputation weight that attracts ongoing support, or redemption can stream slowly over time, allowing protectors to gain liquidity without abandoning their post.</p>
+                        <div class="text-center p-4 bg-gray-50 rounded-lg shadow-inner">
+                            <p class="text-lg font-bold">Stake → <span class="text-[#7A5195]">Stay Registered</span> → Accrue Yield & Reputation → <span class="text-[#FFA600]">Ongoing Sustenance</span></p>
+                        </div>
+                    </div>
+                    
+                </div>
+            </section>
+
+            <section id="hearth" class="bg-[#003F5C] text-white rounded-lg shadow-xl p-6 md:p-8 text-center">
+                <h2 class="text-3xl font-bold mb-4">The Reframe: From Curve to Hearth</h2>
+                <p class="text-xl max-w-3xl mx-auto mb-8">Bonding curves carry speculative DNA. We shift the metaphor and mechanics toward a <span class="font-bold text-[#FFA600]">Hearth</span>—a center of continual tending, warmth, and nourishment.</p>
+                <div class="flex items-center justify-center space-x-8">
+                    <div class="hidden md:block p-4 bg-[#374C80] rounded-lg shadow-lg">
+                        <p class="text-xl font-bold">Continuous Flow</p>
+                    </div>
+                     <div class="hearth">🔥</div>
+                    <div class="hidden md:block p-4 bg-[#374C80] rounded-lg shadow-lg">
+                        <p class="text-xl font-bold">Shared Nourishment</p>
+                    </div>
+                </div>
+                <p class="text-lg max-w-2xl mx-auto mt-8">In the Hearth model, leaving means the end of support, not the realization of it. The registry becomes less like a stock and more like a perpetual guild membership, where <span class="font-bold">proof of care generates ongoing sustenance.</span></p>
+            </section>
+            
+            <section id="synthesis" class="bg-white rounded-lg shadow-xl p-6 md:p-8">
+                <h2 class="text-3xl font-bold text-center text-[#003F5C] mb-6">Synthesis: The Hestia v2 Flywheel</h2>
+                <p class="max-w-3xl mx-auto text-center text-lg mb-10">Hestia v2 blends crisis-response tools with persistence rewards. This creates a positive feedback loop where protectors profit by staying in and tending the hearth, building a more resilient and flourishing commons for all.</p>
+                <div class="flex flex-col md:flex-row items-center justify-around space-y-6 md:space-y-0 text-center">
+                    <div class="p-6 rounded-lg bg-gray-50 shadow-md w-64 h-48 flex flex-col justify-center">
+                        <p class="text-2xl mb-2">📈</p>
+                        <h4 class="text-xl font-bold text-[#BC5090]">Bonding Curves</h4>
+                        <p>Reward crisis response</p>
+                    </div>
+                    <div class="text-4xl text-[#7A5195] font-bold">+</div>
+                    <div class="p-6 rounded-lg bg-gray-50 shadow-md w-64 h-48 flex flex-col justify-center">
+                        <p class="text-2xl mb-2">💧</p>
+                        <h4 class="text-xl font-bold text-[#7A5195]">Flow-Linked Yield</h4>
+                        <p>Provides ongoing sustenance</p>
+                    </div>
+                     <div class="text-4xl text-[#7A5195] font-bold">+</div>
+                    <div class="p-6 rounded-lg bg-gray-50 shadow-md w-64 h-48 flex flex-col justify-center">
+                        <p class="text-2xl mb-2">🏆</p>
+                        <h4 class="text-xl font-bold text-[#374C80]">Reputation Systems</h4>
+                        <p>Incentivizes long-term presence</p>
+                    </div>
+                </div>
+                 <div class="text-center mt-10">
+                    <p class="text-6xl mb-4">👇</p>
+                    <div class="inline-block p-4 bg-[#FFA600] text-white rounded-lg shadow-lg">
+                        <h3 class="text-2xl font-bold">A Persistent, Thriving Commons</h3>
+                    </div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+    <script>
+        const brilliantBlues = {
+            darkBlue: '#003F5C',
+            midBlue: '#374C80',
+            purple: '#7A5195',
+            magenta: '#BC5090',
+            pink: '#EF5675',
+            orange: '#FF764A',
+            yellow: '#FFA600',
+            white: '#FFFFFF',
+            gray: '#6b7280'
+        };
+
+        const processLabel = (label) => {
+            const maxLength = 16;
+            if (typeof label !== 'string' || label.length <= maxLength) {
+                return label;
+            }
+            const words = label.split(' ');
+            const lines = [];
+            let currentLine = '';
+            for (const word of words) {
+                if ((currentLine + ' ' + word).trim().length > maxLength) {
+                    lines.push(currentLine.trim());
+                    currentLine = word;
+                } else {
+                    currentLine = (currentLine + ' ' + word).trim();
+                }
+            }
+            if (currentLine) {
+                lines.push(currentLine.trim());
+            }
+            return lines;
+        };
+        
+        const tooltipTitleCallback = function(tooltipItems) {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+              return label.join(' ');
+            } else {
+              return label;
+            }
+        };
+
+        const defaultChartOptions = {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: {
+                legend: {
+                    labels: {
+                        color: brilliantBlues.darkBlue
+                    }
+                },
+                tooltip: {
+                    callbacks: {
+                        title: tooltipTitleCallback
+                    }
+                }
+            },
+            scales: {
+                y: {
+                    beginAtZero: true,
+                    ticks: { color: brilliantBlues.gray },
+                    grid: { color: '#e5e7eb' }
+                },
+                x: {
+                    ticks: { color: brilliantBlues.gray },
+                    grid: { display: false }
+                }
+            }
+        };
+
+        const paradoxData = {
+            labels: ['Crisis', 'Intervention', 'Recovery', 'Flourishing', 'Abundance'],
+            datasets: [{
+                label: 'Token Value (Scarcity Model)',
+                data: [100, 80, 50, 30, 20],
+                borderColor: brilliantBlues.pink,
+                backgroundColor: brilliantBlues.pink + '33',
+                tension: 0.4,
+                fill: true,
+            }, {
+                label: 'Commons Health',
+                data: [20, 40, 70, 90, 100],
+                borderColor: brilliantBlues.purple,
+                backgroundColor: brilliantBlues.purple + '33',
+                tension: 0.4,
+                fill: true,
+            }]
+        };
+        new Chart(document.getElementById('paradoxChart'), {
+            type: 'line',
+            data: paradoxData,
+            options: defaultChartOptions
+        });
+
+        const dualCurveData = {
+            labels: ['Sustained Peace', 'Rising Stress', 'Crisis Peak', 'Recovery', 'Sustained Health'],
+            datasets: [{
+                label: 'Curve A (Stress Response)',
+                data: [10, 40, 100, 30, 15],
+                borderColor: brilliantBlues.orange,
+                backgroundColor: 'transparent',
+                yAxisID: 'y',
+            }, {
+                label: 'Curve B (Stewardship)',
+                data: [40, 45, 50, 70, 90],
+                borderColor: brilliantBlues.midBlue,
+                backgroundColor: 'transparent',
+                yAxisID: 'y',
+            }]
+        };
+        new Chart(document.getElementById('dualCurveChart'), {
+            type: 'line',
+            data: dualCurveData,
+            options: defaultChartOptions
+        });
+        
+        const yieldData = {
+            labels: ['Year 1', 'Year 2', 'Year 3'],
+            datasets: [
+                {
+                    label: 'Old Model (Exit-to-Profit)',
+                    data: [100, 100, 100],
+                    backgroundColor: brilliantBlues.magenta,
+                },
+                {
+                    label: 'Hestia v2 (Staked Principal)',
+                    data: [80, 80, 80],
+                    backgroundColor: brilliantBlues.midBlue,
+                },
+                {
+                    label: 'Hestia v2 (Accrued Yield)',
+                    data: [20, 40, 60],
+                    backgroundColor: brilliantBlues.yellow,
+                }
+            ]
+        };
+        new Chart(document.getElementById('yieldChart'), {
+            type: 'bar',
+            data: yieldData,
+            options: {
+                ...defaultChartOptions,
+                scales: {
+                    ...defaultChartOptions.scales,
+                    x: { ...defaultChartOptions.scales.x, stacked: true },
+                    y: { ...defaultChartOptions.scales.y, stacked: true }
+                },
+                plugins: {
+                    ...defaultChartOptions.plugins,
+                    tooltip: {
+                         ...defaultChartOptions.plugins.tooltip,
+                        mode: 'index'
+                    }
+                }
+            }
+        });
+
+    </script>
+</body>
+</html>
